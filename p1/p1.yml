@@ -1,0 +1,10 @@
+---
+- name: Create a txt file 
+  hosts: local
+  tasks:
+    - name: task name "Create a file"
+      file:
+        path: "{{playbook_dir}}/anotherfile.txt"
+#        path: "{{ansible_env.HOME}}/myfile.txt"
+        state: touch
+        mode: '0644'
